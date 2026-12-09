@@ -1,0 +1,23 @@
+{
+  "name": "pendencias-gestor",
+  "version": "0.4.0",
+  "description": "Painel com as perguntas que esperam a sua resposta. Liga em qualquer sessão ou só na sessão configurada.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "DataAgile"
+  },
+  "userConfig": {
+    "sessao": {
+      "type": "string",
+      "title": "Sessão",
+      "description": "Use * para ligar em qualquer sessão ou informe um nome de sessão (claude -n).",
+      "default": "*"
+    },
+    "responsavel": {
+      "type": "string",
+      "title": "Seu nome",
+      "description": "Seu nome (opcional), usado nos textos da regra",
+      "default": ""
+    }
+  }
+}
