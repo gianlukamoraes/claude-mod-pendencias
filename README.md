@@ -52,3 +52,7 @@ Duas sessões abertas na mesma pasta dividem a mesma lista.
 
     claude plugin uninstall pendencias-gestor@pendencias
     claude plugin marketplace remove pendencias
+
+## Licença
+
+MIT. Veja o arquivo [LICENSE](LICENSE).
